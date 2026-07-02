@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* Global settings override */
+.stApp {
+    font-family: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+    background: radial-gradient(circle at 10% 20%, rgb(15, 12, 33) 0%, rgb(9, 9, 21) 90%);
+    color: #F8FAFC;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: rgba(13, 10, 31, 0.95) !important;
+    border-right: 1px solid rgba(99, 91, 255, 0.15) !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown h1, 
+[data-testid="stSidebar"] .stMarkdown h2,
+[data-testid="stSidebar"] .stMarkdown h3 {
+    font-family: 'Outfit', sans-serif;
+    color: #A5B4FC !important;
+    font-weight: 600;
+}
+
+/* Glassmorphism main card */
+.glass-card {
+    background: rgba(26, 21, 62, 0.35);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 16px;
+    border: 1px solid rgba(99, 91, 255, 0.2);
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    transition: transform 0.3s ease, border 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-4px);
+    border: 1px solid rgba(99, 91, 255, 0.4);
+}
+
+/* Metric Display styling */
+.metric-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.metric-item {
+    background: rgba(99, 91, 255, 0.1);
+    border: 1px solid rgba(99, 91, 255, 0.15);
+    border-radius: 12px;
+    padding: 16px 24px;
+    text-align: center;
+    min-width: 140px;
+    flex-grow: 1;
+}
+
+.metric-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #635BFF;
+    font-family: 'Outfit', sans-serif;
+    text-shadow: 0 0 10px rgba(99, 91, 255, 0.3);
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    color: #94A3B8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+/* Text Gradient Header */
+.gradient-text {
+    background: linear-gradient(135deg, #FFF 0%, #A5B4FC 50%, #635BFF 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+/* Progress bar customization */
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #635BFF 0%, #C084FC 100%);
+    border-radius: 10px;
+}
+
+/* Tab styling overrides */
+button[data-baseweb="tab"] {
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+    color: #94A3B8 !important;
+    background-color: transparent !important;
+    border: none !important;
+    padding: 12px 20px !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: #FFF !important;
+    border-bottom: 2px solid #635BFF !important;
+}
+
+button[data-baseweb="tab"]:hover {
+    color: #E2E8F0 !important;
+}
+
+/* Badge layouts */
+.perf-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.perf-excellent { background-color: rgba(16, 185, 129, 0.15); color: #34D399; border: 1px solid rgba(16, 185, 129, 0.3); }
+.perf-good { background-color: rgba(59, 130, 246, 0.15); color: #60A5FA; border: 1px solid rgba(59, 130, 246, 0.3); }
+.perf-satisfactory { background-color: rgba(245, 158, 11, 0.15); color: #FBBF24; border: 1px solid rgba(245, 158, 11, 0.3); }
+.perf-pass { background-color: rgba(139, 92, 246, 0.15); color: #A78BFA; border: 1px solid rgba(139, 92, 246, 0.3); }
+.perf-fail { background-color: rgba(239, 68, 68, 0.15); color: #F87171; border: 1px solid rgba(239, 68, 68, 0.3); }
+
+/* Expander panel custom styles */
+.streamlit-expanderHeader {
+    background-color: rgba(26, 21, 62, 0.2) !important;
+    border: 1px solid rgba(99, 91, 255, 0.1) !important;
+    border-radius: 8px !important;
+}
